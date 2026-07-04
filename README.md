@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:FF00CC,50:333399,100:00DBDE&text=CINEMA%20FINDER&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
+</p>
+
 # Cinema Finder
 
 Cinema Finder is a React app for browsing cinema locations across Australia and New Zealand. It displays cinemas on an interactive map, groups them by franchise, and includes a nearby-cinemas view that uses the user's location.
